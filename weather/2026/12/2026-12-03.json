@@ -1,7 +1,7 @@
 {
  "source": "https://previous-runs-api.open-meteo.com/v1/forecast",
  "licence": "CC BY 4.0, Open-Meteo",
- "fetched_at": "2026-12-03T04:45:34Z",
+ "fetched_at": "2026-12-03T05:23:48Z",
  "valid_day": "2026-12-04",
  "points": {
   "scotland_north": {
@@ -5031,6 +5031,7 @@
   "2026-12-03T02:53:33Z",
   "2026-12-03T03:27:16Z",
   "2026-12-03T04:05:10Z",
-  "2026-12-03T04:45:34Z"
+  "2026-12-03T04:45:34Z",
+  "2026-12-03T05:23:48Z"
  ]
 }

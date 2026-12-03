@@ -1,13 +1,8 @@
 {
  "source": "https://api.carbonintensity.org.uk/intensity/{now}/fw48h",
  "licence": "CC BY 4.0, National Energy System Operator (NESO)",
- "fetched_at": "2026-12-03T04:45:34Z",
+ "fetched_at": "2026-12-03T05:23:48Z",
  "periods": [
-  {
-   "from": "2026-12-03T04:30Z",
-   "to": "2026-12-03T05:00Z",
-   "forecast": 233
-  },
   {
    "from": "2026-12-03T05:00Z",
    "to": "2026-12-03T05:30Z",
@@ -482,6 +477,11 @@
    "from": "2026-12-05T04:00Z",
    "to": "2026-12-05T04:30Z",
    "forecast": 99
+  },
+  {
+   "from": "2026-12-05T04:30Z",
+   "to": "2026-12-05T05:00Z",
+   "forecast": 97
   }
  ],
  "reads_at": [
@@ -490,6 +490,7 @@
   "2026-12-03T02:53:33Z",
   "2026-12-03T03:27:16Z",
   "2026-12-03T04:05:10Z",
-  "2026-12-03T04:45:34Z"
+  "2026-12-03T04:45:34Z",
+  "2026-12-03T05:23:48Z"
  ]
 }

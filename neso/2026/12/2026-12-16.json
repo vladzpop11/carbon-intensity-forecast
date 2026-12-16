@@ -1,7 +1,7 @@
 {
  "source": "https://api.carbonintensity.org.uk/intensity/{now}/fw48h",
  "licence": "CC BY 4.0, National Energy System Operator (NESO)",
- "fetched_at": "2026-12-16T00:36:42Z",
+ "fetched_at": "2026-12-16T00:58:13Z",
  "periods": [
   {
    "from": "2026-12-16T00:30Z",
@@ -486,6 +486,7 @@
  ],
  "reads_at": [
   "2026-12-16T00:01:54Z",
-  "2026-12-16T00:36:42Z"
+  "2026-12-16T00:36:42Z",
+  "2026-12-16T00:58:13Z"
  ]
 }
